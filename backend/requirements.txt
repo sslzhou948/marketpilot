@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+sqlalchemy
+alembic
+yfinance
+akshare
+pandas
+numpy
+ta-lib
+openai
+python-dotenv
+httpx
+PyYAML

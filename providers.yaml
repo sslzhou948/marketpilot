@@ -1,0 +1,14 @@
+providers:
+  my_custom_api:
+    name: "My Custom Crypto API"
+    base_url: "https://api.coingecko.com/api/v3"
+    endpoints:
+      historical:
+        path: "/coins/{symbol}/market_chart"
+        params:
+          vs_currency: "usd"
+          days: "30"
+          interval: "daily"
+        # Note: CoinGecko structure is complex (array of arrays), 
+        # this is just an example of how config might look.
+        # GenericHttpProvider might need enhancement to handle array-of-arrays if not dict-list.
